@@ -1,4 +1,4 @@
-this is a diff test
+this is a random comment
 just another comment
 another comment
 hi
